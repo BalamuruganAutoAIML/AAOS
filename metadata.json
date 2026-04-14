@@ -1,0 +1,6 @@
+{
+  "name": "AutoDroid Academy",
+  "description": "An interactive learning platform for Android Automotive OS (AAOS) development, featuring architecture modules, VHAL simulations, and HMI design guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
